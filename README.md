@@ -15,7 +15,6 @@ Dependencies confirmed in the Gnome flatpak platform (Gnome 50 as of Gramps 6.1.
 - librsvg2
 
 Dependencies added to the flatpak
-- orjson
 - osmgpsmap with its libsoup dependency
 - graphviz and pygraphviz
 - PyICU
